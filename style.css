@@ -1,0 +1,56 @@
+body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f3f4f6; color: #333; margin: 0; padding: 20px; }
+
+h2, h3 { color: #1f2937; margin-top: 0; }
+
+.center-text { text-align: center; }
+
+.container { 
+background-color: white; max-width: 500px; margin: 40px auto; padding: 30px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+
+.container-large { background-color: white; max-width: 900px; margin: 40px auto; padding: 30px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+
+
+.header-flex { display: flex; justify-content: space-between; align-items: center; }
+
+.form-group { margin-bottom: 15px; text-align: left; }
+
+.form-group label { display: block; font-weight: bold; margin-bottom: 5px; }
+
+.form-group input, .form-group textarea { width: 100%; padding: 10px; border: 1px solid 
+
+#d1d5db; border-radius: 5px; box-sizing: border-box; font-family: inherit; }
+
+.btn { display: inline-block; padding: 10px 15px; text-decoration: none; border-radius: 5px; color: white; border: none; cursor: pointer; font-size: 16px; text-align: center; box-sizing: border-box; }
+
+.btn-primary { background-color: #3b82f6; width: 100%; margin-bottom: 10px; }
+
+.btn-primary:hover { background-color: #2563eb; }
+
+.btn-success { background-color: #10b981; width: 100%; margin-bottom: 10px; }
+
+.btn-success:hover { background-color: #059669; }
+
+.btn-danger { background-color: #ef4444; width: auto; }
+
+.btn-danger:hover { background-color: #dc2626; }
+
+.alert { padding: 10px; margin-bottom: 15px; border-radius: 5px; }
+
+.alert-danger { background-color: #fee2e2; color: #b91c1c; border: 1px solid #f87171; }
+
+.alert-success { background-color: #d1fae5; color: #047857; border: 1px solid #34d399; }
+
+table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+
+table th, table td { padding: 12px; border: 1px solid #e5e7eb; text-align: left; }
+
+table th { background-color: #f9fafb; font-weight: bold; }
+
+a { color: #3b82f6; text-decoration: none; }
+
+a:hover { text-decoration: underline; }
+
+.link-edit { font-weight: bold; }
+
+.link-delete { color: #ef4444; font-weight: bold; }
+
